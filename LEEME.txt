@@ -1,0 +1,7 @@
+ATLAS INTELLIGENCE MOBILE BETA
+1. Descomprime el ZIP. Para instalar como PWA necesitas un sitio HTTPS. Puedes usar un alojamiento estático gratuito sujeto a sus condiciones (por ejemplo GitHub Pages). Sube index.html, app.js, manifest.json, sw.js y los dos iconos a la raíz del sitio. No subas capturas ni datos personales.
+2. Abre la URL HTTPS publicada en Safari (iPhone), Compartir > Añadir a pantalla de inicio. En Android Chrome, menú > Instalar aplicación o Añadir a pantalla de inicio.
+3. Abre Atlas, carga una captura, selecciona con el dedo solamente las velas y pulsa Analizar. El activo y temporalidad se seleccionan manualmente.
+4. Para probar en Mac: desde esta carpeta ejecuta python3.12 -m http.server 8000 --bind 127.0.0.1 y abre http://localhost:8000. Esto no publica la aplicación en el teléfono.
+Privacidad: procesamiento en el navegador, historial y notas en localStorage; exporta copias antes de borrar datos del navegador. No se envían capturas. El alojamiento del código puede ser público. No contiene claves.
+Limitaciones: detección por color experimental, no OCR ni modelo predictivo, no aprendizaje autónomo ni descarga de videos, no validación financiera. La biblioteca admite notas manuales y enlaces. La voz depende del navegador. No se ha probado en teléfonos reales. No hay APK ni IPA firmado.
